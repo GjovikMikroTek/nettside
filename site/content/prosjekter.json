@@ -1,36 +1,15 @@
 {
   "prosjekter": [
     {
-      "status": "Planlegges",
-      "publisert": true,
-      "tittel": "Test",
-      "ingress": "jjhhujhh",
-      "tekst": "ghtehyh"
-    },
-    {
-      "status": "Planlegges",
-      "publisert": true,
-      "tittel": "Test 2",
-      "ingress": "terhrh",
-      "tekst": "therthwrtht"
-    },
-    {
       "bilde": "/images/uploads/gmt-mikrohus-3d.png",
-      "tittel_en": "GMT Micro House",
-      "tekst_en": "At Gjøvik MikroTek (GMT), we are now taking our first step towards the compact homes of the future.\n\nOur first project is a modern micro house of about 30 m², combining functionality, efficient use of space and smart solutions. With a well-planned layout, a loft and a focus on energy efficiency, we want to show how small spaces can offer big possibilities.\n\nThe project is the start of our journey towards developing innovative, sustainable and practical housing – without compromising on comfort and quality of living.",
+      "tittel_en": "Micro House 2026/2027",
+      "tekst_en": "Gjøvik MikroTek is embarking on its first project with the ambition of developing a fully functional home within a limited space. The goal is to design and build a tiny house that meets the Norwegian building regulations (TEK17) for year-round residential use.\n\nThrough innovative construction solutions, carefully selected materials and efficient use of space, we aim to demonstrate the potential of compact living.\n\nThe autumn of 2026 has been dedicated to concept development, planning and technical design. With construction scheduled to begin in February 2027, we look forward to turning our drawings, calculations and ideas into reality.",
       "publisert": true,
       "status": "Planlegges",
-      "ingress_en": "Our first project is a modern micro house of about 30 m² with a loft, a well-planned layout and a focus on energy efficiency.",
+      "ingress_en": "Our first project is the development of a modern, space-efficient tiny house designed to meet the Norwegian building regulations (TEK17) for year-round residential use.",
       "ingress": "Vårt første prosjekt er utviklingen av et moderne, arealeffektivt mikrohus som skal oppfylle kravene i TEK17 for helårsboliger.",
       "tekst": "Gjøvik MikroTek tar fatt på sitt første prosjekt med en ambisjon om å utvikle en fullverdig bolig på begrenset areal. Målet er å prosjektere og bygge et mikrohus som oppfyller de byggtekniske kravene i TEK17 for mikrohus som helårsbolig.\n\nGjennom smarte konstruksjonsløsninger, bevisste materialvalg og effektiv arealutnyttelse ønsker vi å vise hvilke muligheter som ligger i kompakte boliger.\n\nHøsten 2026 har vært viet til konseptutvikling, planlegging og teknisk prosjektering. Med planlagt byggestart i februar 2027 ser vi frem til å omsette tegninger, beregninger og idéer til virkelighet.",
       "tittel": "Mikrohus 2026/2027"
-    },
-    {
-      "status": "Planlegges",
-      "publisert": true,
-      "tittel": "tes4 ",
-      "ingress": "errgah",
-      "tekst": "gbadbadgg"
     }
   ]
 }
