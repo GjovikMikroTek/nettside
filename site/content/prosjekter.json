@@ -1,17 +1,6 @@
 {
   "prosjekter": [
     {
-      "bilde": "/images/uploads/gmt-mikrohus-3d.png",
-      "tittel_en": "GMT Micro House",
-      "tekst_en": "At Gjøvik MikroTek (GMT), we are now taking our first step towards the compact homes of the future.\n\nOur first project is a modern micro house of about 30 m², combining functionality, efficient use of space and smart solutions. With a well-planned layout, a loft and a focus on energy efficiency, we want to show how small spaces can offer big possibilities.\n\nThe project is the start of our journey towards developing innovative, sustainable and practical housing – without compromising on comfort and quality of living.",
-      "publisert": true,
-      "status": "Planlegges",
-      "ingress_en": "Our first project is a modern micro house of about 30 m² with a loft, a well-planned layout and a focus on energy efficiency.",
-      "ingress": "Vårt første prosjekt er utviklingen av et moderne, arealeffektivt mikrohus som skal oppfylle kravene i TEK17 for helårsboliger.",
-      "tekst": "Gjøvik MikroTek tar fatt på sitt første prosjekt med en ambisjon om å utvikle en fullverdig bolig på begrenset areal. Målet er å prosjektere og bygge et mikrohus som oppfyller de byggtekniske kravene i TEK17 for mikrohus som helårsbolig.\n\nGjennom smarte konstruksjonsløsninger, bevisste materialvalg og effektiv arealutnyttelse ønsker vi å vise hvilke muligheter som ligger i kompakte boliger.\n\nHøsten 2026 har vært viet til konseptutvikling, planlegging og teknisk prosjektering. Med planlagt byggestart i februar 2027 ser vi frem til å omsette tegninger, beregninger og idéer til virkelighet.",
-      "tittel": "Mikrohus 2026/2027"
-    },
-    {
       "status": "Planlegges",
       "publisert": true,
       "tittel": "Test",
@@ -24,6 +13,17 @@
       "tittel": "Test 2",
       "ingress": "terhrh",
       "tekst": "therthwrtht"
+    },
+    {
+      "bilde": "/images/uploads/gmt-mikrohus-3d.png",
+      "tittel_en": "GMT Micro House",
+      "tekst_en": "At Gjøvik MikroTek (GMT), we are now taking our first step towards the compact homes of the future.\n\nOur first project is a modern micro house of about 30 m², combining functionality, efficient use of space and smart solutions. With a well-planned layout, a loft and a focus on energy efficiency, we want to show how small spaces can offer big possibilities.\n\nThe project is the start of our journey towards developing innovative, sustainable and practical housing – without compromising on comfort and quality of living.",
+      "publisert": true,
+      "status": "Planlegges",
+      "ingress_en": "Our first project is a modern micro house of about 30 m² with a loft, a well-planned layout and a focus on energy efficiency.",
+      "ingress": "Vårt første prosjekt er utviklingen av et moderne, arealeffektivt mikrohus som skal oppfylle kravene i TEK17 for helårsboliger.",
+      "tekst": "Gjøvik MikroTek tar fatt på sitt første prosjekt med en ambisjon om å utvikle en fullverdig bolig på begrenset areal. Målet er å prosjektere og bygge et mikrohus som oppfyller de byggtekniske kravene i TEK17 for mikrohus som helårsbolig.\n\nGjennom smarte konstruksjonsløsninger, bevisste materialvalg og effektiv arealutnyttelse ønsker vi å vise hvilke muligheter som ligger i kompakte boliger.\n\nHøsten 2026 har vært viet til konseptutvikling, planlegging og teknisk prosjektering. Med planlagt byggestart i februar 2027 ser vi frem til å omsette tegninger, beregninger og idéer til virkelighet.",
+      "tittel": "Mikrohus 2026/2027"
     },
     {
       "status": "Planlegges",
