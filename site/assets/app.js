@@ -51,8 +51,7 @@ const TEKST = {
     Hovedsponsor: 'Hovedsponsor', Sponsor: 'Sponsor', Samarbeidspartner: 'Samarbeidspartner',
     kontakt: 'Kontakt', epost_tekst: 'Send oss en e-post på', k_organisasjon: 'Organisasjon', k_leder: 'Leder', k_kontakt: 'Ta kontakt', k_orgnr: 'Org.nr.', k_tlf: 'Telefon', k_epost: 'E-post', skjema: 'Fyll ut kontaktskjema',
     bunn: 'Studentorganisasjon ved NTNU Gjøvik', bytt: 'English', bytt_tittel: 'Switch to English',
-    meny: 'Meny', nav_medlem: 'Bli medlem', banner_tittel: 'Bli med og bygg!',
-    banner_tekst: 'Medlemskap er gratis og åpent for studenter ved NTNU Gjøvik.',
+    meny: 'Meny', nav_medlem: 'Bli medlem', banner_knapp: 'Meld deg inn', banner_tittel: 'Bli med og bygg!',
     skjema_tittel: 'Innmeldingsskjema',
     skjema_mangler: 'Innmeldingsskjemaet kommer snart. Ta kontakt med styret i mellomtiden.',
     f_tittel: 'INNMELDING', f_paakrevd: 'Alle felt må fylles ut', f_fornavn: 'Fornavn', f_etternavn: 'Etternavn', f_epost: 'E-post', f_telefon: 'Telefon',
@@ -80,8 +79,7 @@ const TEKST = {
     Hovedsponsor: 'Main sponsor', Sponsor: 'Sponsor', Samarbeidspartner: 'Partner',
     kontakt: 'Contact', epost_tekst: 'Email us at', k_organisasjon: 'Organisation', k_leder: 'Chair', k_kontakt: 'Get in touch', k_orgnr: 'Org. no.', k_tlf: 'Phone', k_epost: 'Email', skjema: 'Fill out the contact form',
     bunn: 'Student organisation at NTNU Gjøvik', bytt: 'Norsk', bytt_tittel: 'Bytt til norsk',
-    meny: 'Menu', nav_medlem: 'Join us', banner_tittel: 'Come build with us!',
-    banner_tekst: 'Membership is free and open to students at NTNU Gjøvik.',
+    meny: 'Menu', nav_medlem: 'Join us', banner_knapp: 'Sign up', banner_tittel: 'Come build with us!',
     skjema_tittel: 'Membership form',
     skjema_mangler: 'The membership form is coming soon. Please contact the board in the meantime.',
     f_tittel: 'SIGN UP', f_paakrevd: 'All fields are required', f_fornavn: 'First name', f_etternavn: 'Last name', f_epost: 'Email', f_telefon: 'Phone',
@@ -366,6 +364,38 @@ function visTakk() {
   vindu.showModal();
 }
 
+// Sponsorlogoer lastes ofte opp med mye hvit (eller gjennomsiktig) kant rundt, og blir da bittesmå i boksen.
+// Klipper bort kanten i nettleseren, så selve logoen fyller plassen. Gjelder bare bilder fra egen side.
+function klippKant(img) {
+  const kjør = () => {
+    if (img.dataset.klippet) return;
+    img.dataset.klippet = '1';
+    try {
+      const w = img.naturalWidth, h = img.naturalHeight;
+      if (!w || !h) return;
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(img, 0, 0);
+      const d = x.getImageData(0, 0, w, h).data;
+      let x0 = w, y0 = h, x1 = -1, y1 = -1;
+      for (let y = 0; y < h; y++) for (let i = 0; i < w; i++) {
+        const k = (y * w + i) * 4;
+        if (d[k + 3] > 20 && (d[k] < 235 || d[k + 1] < 235 || d[k + 2] < 235)) {
+          if (i < x0) x0 = i; if (i > x1) x1 = i; if (y < y0) y0 = y; if (y > y1) y1 = y;
+        }
+      }
+      if (x1 < 0) return;
+      const m = Math.round(Math.max(x1 - x0, y1 - y0) * 0.03);
+      x0 = Math.max(0, x0 - m); y0 = Math.max(0, y0 - m); x1 = Math.min(w - 1, x1 + m); y1 = Math.min(h - 1, y1 + m);
+      const bw = x1 - x0 + 1, bh = y1 - y0 + 1;
+      if (bw * bh > w * h * 0.85) return; // nesten ingen kant: la bildet være
+      const u = document.createElement('canvas'); u.width = bw; u.height = bh;
+      u.getContext('2d').drawImage(c, x0, y0, bw, bh, 0, 0, bw, bh);
+      img.src = u.toDataURL('image/png');
+    } catch (e) { /* bilde fra annen side: vis det som det er */ }
+  };
+  if (img.complete && img.naturalWidth) kjør(); else img.addEventListener('load', kjør, { once: true });
+}
+
 async function visForside() {
   visTakk();
   try {
@@ -414,6 +444,7 @@ async function visForside() {
           return url ? `<a class="sponsor" href="${esc(url)}" target="_blank" rel="noopener">${inni}</a>` : `<div class="sponsor">${inni}</div>`;
         }).join('') + '</div>';
     }).join('') : `<p class="tom">${esc(t('sponsor_tom'))}</p>`;
+    document.querySelectorAll('#sponsor-liste img').forEach(klippKant);
 
     // Kontakt i to spalter: organisasjonen og kanalene
     const linje = (etikett, verdi) => verdi ? `<span class="k-etikett">${esc(etikett)}</span>${verdi}` : '';
