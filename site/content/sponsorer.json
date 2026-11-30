@@ -9,7 +9,8 @@
     {
       "niva": "Sponsor",
       "navn": "Forestia",
-      "logo": "/images/uploads/forestia.png"
+      "logo": "/images/uploads/forestia.png",
+      "lenke": "https://www.forestia.no/"
     }
   ]
 }
