@@ -6,46 +6,54 @@
       "rolle_en": "Chair",
       "bilde": "/images/uploads/benjamin.jpg",
       "epost": "",
-      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går andre året på geomatikkingeniørstudiet.\n\nSom styreleder har jeg ansvaret for de ukentlige møtene våre, og kontakt med andre organisasjoner. Ellers hjelper jeg til der det trengs.\n\n</div>"
+      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går andre året på geomatikkingeniørstudiet.\n\nSom styreleder har jeg ansvaret for de ukentlige møtene våre, og kontakt med andre organisasjoner. Ellers hjelper jeg til der det trengs.\n\n</div>",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 21 years old and currently in my second year of studying Geomatics Engineering.\n\nAs Chair of the Board, I am responsible for organising our weekly meetings and maintaining contact with other organisations. I also help out wherever needed.\n\n</div>"
     },
     {
       "navn": "Paulina Andzel",
       "rolle": "Nestleder",
-      "rolle_en": "Vice chair",
+      "rolle_en": "Vice Chair",
       "bilde": "/images/uploads/paulina.jpg",
       "epost": "",
-      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går tredje året på byggingeniørstudiet.\n\nSom nestleder har jeg ansvaret for å støtte lederen og bidrar til at beslutninger blir gjennomført.\n\n</div>"
+      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går tredje året på byggingeniørstudiet.\n\nSom nestleder har jeg ansvaret for å støtte lederen og bidrar til at beslutninger blir gjennomført.\n\n</div>",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 21 years old and currently in my third year of studying Civil Engineering.\n\nAs Vice Chair of the Board, I am responsible for supporting the Chair and helping ensure that decisions are put into action.\n\n</div>"
     },
     {
       "navn": "Mohamed Haj Hasan",
       "rolle": "Økonomileder",
-      "rolle_en": "Head of finance",
+      "rolle_en": "Head of Finance",
       "bilde": "/images/uploads/mohamed.jpg",
       "epost": "",
-      "om": "<div class=\"sentrert\">\n\nJeg er 19 år og går første året på byggingeniørstudiet.\n\nSom økonomileder har jeg ansvaret for innkjøp og å holde oversikt over budsjettet.\n\n</div>"
+      "om": "<div class=\"sentrert\">\n\nJeg er 19 år og går første året på byggingeniørstudiet.\n\nSom økonomileder har jeg ansvaret for innkjøp og å holde oversikt over budsjettet.\n\n</div>",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 19 years old and currently in my first year of studying Civil Engineering.\n\nAs Head of Finance, I am responsible for purchasing and overseeing the organisation's budget.\n\n</div>"
     },
     {
       "navn": "Nils Gåsemyr Staalesen",
       "rolle": "Sponsoransvarlig",
-      "rolle_en": "Sponsorship manager",
+      "rolle_en": "Sponsorship Manager",
       "bilde": "/images/uploads/nils.jpg",
       "epost": "",
-      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går første året på byggingeniørstudiet.\n\nMin jobb er å være en kommunikasjonslinje mellom sponsorer og styret til GMT, i tillegg sørge for at begge parter er fornøyde med samarbeidet.\n\n</div>"
+      "om": "<div class=\"sentrert\">\n\nJeg er 21 år og går første året på byggingeniørstudiet.\n\nMin jobb er å være en kommunikasjonslinje mellom sponsorer og styret til GMT, i tillegg sørge for at begge parter er fornøyde med samarbeidet.\n\n</div>",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 21 years old and currently in my first year of studying Civil Engineering.\n\nMy role is to act as the main point of contact between our sponsors and the GMT board, ensuring effective communication and a successful partnership that benefits both parties.\n\n</div>"
     },
     {
       "navn": "Thomas Brix",
       "rolle": "HR-ansvarlig",
-      "rolle_en": "HR manager",
+      "rolle_en": "HR Manager",
       "bilde": "/images/uploads/thomas.jpg",
       "epost": "",
-      "om": "<div class=\"sentrert\">\n\nJeg er 27 år og går første året på byggingeniørstudiet.\n\nJeg skal bidra til at GMT har menneskene, kompetansen og samarbeidet som trengs for å gjennomføre mikrohusprosjektet.\n\n</div>"
+      "om": "<div class=\"sentrert\">\n\nJeg er 27 år og går første året på byggingeniørstudiet.\n\nJeg skal bidra til at GMT har menneskene, kompetansen og samarbeidet som trengs for å gjennomføre mikrohusprosjektet.\n\n</div>",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 27 years old and currently in my first year of studying Civil Engineering.\n\nMy role is to ensure that GMT has the people, expertise and collaboration needed to successfully complete the tiny house project.\n\n</div>"
     },
     {
       "navn": "Maria Graf",
       "rolle": "PR-ansvarlig",
       "om": "<div class=\"sentrert\">\n\nJeg er 23 år og går tredje året på byggingeniørstudiet.\n\nSom PR-ansvarlig vil jeg bidra til promotering av projektet og GMT-teamet på sosiale medier!\n\n</div>",
-      "bilde": "/images/uploads/maria.jpg"
+      "bilde": "/images/uploads/maria.jpg",
+      "om_en": "\n\n<div class=\"sentrert\">\n\nI am 23 years old and currently in my third year of studying Civil Engineering.\n\nAs PR Manager, my role is to promote the project and the GMT team through social media!\n\n</div>",
+      "rolle_en": "PR Manager"
     }
   ],
-  "intro": "Bli bedre kjent med styret vårt!"
+  "intro": "Bli bedre kjent med styret vårt!",
+  "intro_en": "Get to know our board members!"
 }
